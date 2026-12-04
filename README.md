@@ -176,8 +176,8 @@ credit-risk-modelling/
                                   # random_forest.joblib from the notebook is untracked
 ```
 
-`docs/`, `HANDOVER.md` and the `CLAUDE*.md` files at the repository root are
-working material for the ongoing rework of this repository, not part of the
+`docs/`, `plans/`, `AGENTS.md`, `CODING_RULES.md` and `CLAUDE.md` are working
+material for coding agents and the rework of this repository, not part of the
 analysis.
 
 ### Design
